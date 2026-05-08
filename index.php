@@ -10,7 +10,7 @@
     </style>
 </head>
 <body>
-    <h2>Validador de Palíndromos</h2>
+    <h2>Validador de Palindromos</h2>
     <form method="post">
         <label>Escribe una palabra o frase:</label><br>
         <input type="text" name="texto" required>
@@ -27,9 +27,9 @@
 
         echo "<div class='resultado'>";
         if ($normalizado == $invertido) {
-            echo "✅ '$entrada' es un palíndromo";
+            echo "Correcto: Es un palindromo '$entrada' es un palindromo";
         } else {
-            echo "❌ '$entrada' NO es un palíndromo";
+            echo "Incorrecto: No es un palindromo '$entrada' NO es un palindromo";
         }
         echo "</div>";
     }
