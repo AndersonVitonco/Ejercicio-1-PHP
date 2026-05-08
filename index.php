@@ -21,13 +21,10 @@
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $entrada = $_POST["texto"];
 
-        // se normaliza: minúsculas y quite los espacios  
         $normalizado = strtolower(str_replace(' ', '', $entrada));
 
-        // Invertir el texto
         $invertido = strrev($normalizado);
 
-        // Comparare  y se mostrara el  resultado
         echo "<div class='resultado'>";
         if ($normalizado == $invertido) {
             echo "✅ '$entrada' es un palíndromo";
